@@ -1,5 +1,5 @@
 import puz from '../input.js'
-let crates = puz.split('\n').map(r=>+r)
+let crates = puz.split('\n')
 
 let frequency = {}
 crates.forEach(crate=>frequency[crate] = (frequency[crate] || 0) + 1)
