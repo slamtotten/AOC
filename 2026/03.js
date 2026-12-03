@@ -34,8 +34,7 @@ function sqCheckB(x,y,grid){
             let crn3 = [crn2[0]-r,crn2[1]+size-r]
             if(crn3[1] >= grid.length){continue}
             let crn4 = [crn3[0]-size+r,crn3[1]-r]
-            if(crn4[0] <0){continue}
-            if(grid[crn2[1]][crn2[0]] == null || grid[crn3[1]] == null || grid[crn4[1]][crn4[0]] == null){continue}
+            if(crn4[0] <0){continue}          
             if(grid[crn2[1]][crn2[0]] == '#' && grid[crn3[1]][crn3[0]] == '#' && grid[crn4[1]][crn4[0]] == '#'){squares++}
         }    
         size++
