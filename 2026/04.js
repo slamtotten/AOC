@@ -15,8 +15,8 @@ function compareChunk(barcode){
     if(letterbank.length == 0){return 1}
     for(let instLength = letterbank.length; instLength <= barcode.length;instLength++){
         let match = true
-        let inst = new Array(instLength).fill('?')
-        for(let start = 0;start<barcode.length;start+=instLength){
+        let inst = barcode.slice(0,instLength).split('')
+        for(let start = instLength;start<barcode.length;start+=instLength){
             let chunk = barcode.slice(start,start+instLength).split('')
             for(let i = 0;i<chunk.length;i++){
                 if(chunk[i] == '?'){continue}
